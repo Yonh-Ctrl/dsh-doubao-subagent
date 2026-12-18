@@ -1,0 +1,49 @@
+# 依赖与包管理器产物
+node_modules/
+.pnpm-store/
+*.tgz
+
+# 日志与调试输出
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+
+# 临时文件与本地备份
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+*.local
+
+# 编辑器与系统垃圾
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 环境变量、密钥与证书
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# 测试与覆盖率产物
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+*.tap
+
+# 插件运行产物（状态文件应放在 DSH 配置目录，归档默认也在那里）
+doubao-subagent.json
+artifacts/
+成果总览.md
+index.jsonl

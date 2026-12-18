@@ -1,0 +1,49 @@
+{
+  "name": "dsh-doubao-subagent",
+  "version": "2.2.0",
+  "description": "豆包子智能体：原生可开关、成本优先把豆包能做的整项任务交给他，允许他用自己的电脑、文件、终端、浏览器、技能和插件完成；成果归档主侧、默认清理指派会话，失败由主智能体接手。",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "node --test test/unit.mjs test/routing.mjs test/archive.mjs test/reliability.mjs",
+    "test:smoke": "node test/smoke.mjs",
+    "test:live": "node test/live.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Yonh-Ctrl/dsh-doubao-subagent.git"
+  },
+  "homepage": "https://github.com/Yonh-Ctrl/dsh-doubao-subagent#readme",
+  "bugs": {
+    "url": "https://github.com/Yonh-Ctrl/dsh-doubao-subagent/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "doubao",
+    "subagent",
+    "cordis",
+    "plugin"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
